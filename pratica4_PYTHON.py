@@ -4,4 +4,4 @@ for ano_nascimento in range(0, 7):
     if ano_nascimento <= 2008:
         print('Você é maior de idade.')
     else:
-        print('Voê ainda não é maior de idade')
+        print('Você ainda não é maior de idade')
