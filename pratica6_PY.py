@@ -1,18 +1,19 @@
 soma_idade = 0
-max_idade_homem_velho = 0
+max_idade_homem = 0
 nome_homem_velho = ''
 mulher_menos_20 = 0
 
-for pessoa in range(0, 4):
+for pessoa in range(1, 5):
 
-    nome = input('Digite o nome da pessoa: ')
-    idade = int(input('Digite a idade da pessoa: '))
-    sexo = input('Digite o sexo da pessoa (M/F): ')
+    print(f'---{pessoa}ª PESSOA---')
+    nome = input('Nome: ')
+    idade = int(input('Idade: '))
+    sexo = input('Sexo (M/F): ')
     soma_idade += idade
     
     if sexo == 'M' or sexo == 'm':
-        if max_idade_homem_velho < idade:
-            max_idade_homem_velho = idade
+        if max_idade_homem < idade:
+            max_idade_homem = idade
             nome_homem_velho = nome
 
     if sexo == 'F' or sexo == 'f':
@@ -22,8 +23,8 @@ for pessoa in range(0, 4):
 media_idade = soma_idade / 4
 print(f'A média das idades é: {media_idade}')
 
-if max_idade_homem_velho > 0:
-    print(f'A idade do homem mais velho é: {nome_homem_velho} com {max_idade_homem_velho} anos.')
+if max_idade_homem > 0:
+    print(f'A idade do homem mais velho é: {nome_homem_velho} com {max_idade_homem} anos.')
 else:
     print('Não há homens cadastrados.')
 
