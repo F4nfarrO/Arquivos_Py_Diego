@@ -1,3 +1,4 @@
+# Código melhorado da prática 11
 a1 = int(input('Primeiro termo: '))
 an = int(input('Último termo: '))
 r = int(input('Razão: '))
