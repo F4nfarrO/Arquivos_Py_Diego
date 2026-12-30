@@ -8,7 +8,6 @@ while n < fib:
 
 # Exemplo utilizando for
 fib = int(input(''))
-
 n, i = 0, 1
 
 for fibonacci in range(fib):
